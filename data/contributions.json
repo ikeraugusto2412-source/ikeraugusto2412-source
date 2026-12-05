@@ -1,7 +1,7 @@
 {
  "user": "ikeraugusto2412-source",
- "total": 102,
- "current_streak": 2,
+ "total": 104,
+ "current_streak": 1,
  "longest_streak": 35,
  "best_day": {
   "date": "2026-12-03",
@@ -21,7 +21,7 @@
   "2026-09": 3,
   "2026-10": 38,
   "2026-11": 34,
-  "2026-12": 15
+  "2026-12": 17
  },
  "days": [
   {
@@ -1873,6 +1873,11 @@
    "date": "2026-12-04",
    "level": 0,
    "count": 0
+  },
+  {
+   "date": "2026-12-05",
+   "level": 1,
+   "count": 2
   }
  ]
 }
