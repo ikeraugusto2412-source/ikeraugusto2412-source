@@ -124,7 +124,7 @@
 <rect class="c" style="animation-delay:0.374s" x="286" y="59" width="12" height="12" rx="2.5" fill="#161b22"><title>2026-04-06: 0</title></rect>
 <rect class="c" style="animation-delay:0.396s" x="286" y="74" width="12" height="12" rx="2.5" fill="#161b22"><title>2026-04-07: 0</title></rect>
 <rect class="c" style="animation-delay:0.418s" x="286" y="89" width="12" height="12" rx="2.5" fill="#161b22"><title>2026-04-08: 0</title></rect>
-<rect class="c" style="animation-delay:0.440s" x="286" y="104" width="12" height="12" rx="2.5" fill="#006d32"><title>2026-04-09: 4</title></rect>
+<rect class="c" style="animation-delay:0.440s" x="286" y="104" width="12" height="12" rx="2.5" fill="#0e4429"><title>2026-04-09: 4</title></rect>
 <rect class="c" style="animation-delay:0.462s" x="286" y="119" width="12" height="12" rx="2.5" fill="#161b22"><title>2026-04-10: 0</title></rect>
 <rect class="c" style="animation-delay:0.484s" x="286" y="134" width="12" height="12" rx="2.5" fill="#161b22"><title>2026-04-11: 0</title></rect>
 <rect class="c" style="animation-delay:0.374s" x="301" y="44" width="12" height="12" rx="2.5" fill="#161b22"><title>2026-04-12: 0</title></rect>
@@ -312,7 +312,7 @@
 <rect class="c" style="animation-delay:0.946s" x="676" y="59" width="12" height="12" rx="2.5" fill="#0e4429"><title>2026-10-05: 1</title></rect>
 <rect class="c" style="animation-delay:0.968s" x="676" y="74" width="12" height="12" rx="2.5" fill="#0e4429"><title>2026-10-06: 1</title></rect>
 <rect class="c" style="animation-delay:0.990s" x="676" y="89" width="12" height="12" rx="2.5" fill="#0e4429"><title>2026-10-07: 1</title></rect>
-<rect class="c" style="animation-delay:1.012s" x="676" y="104" width="12" height="12" rx="2.5" fill="#006d32"><title>2026-10-08: 4</title></rect>
+<rect class="c" style="animation-delay:1.012s" x="676" y="104" width="12" height="12" rx="2.5" fill="#0e4429"><title>2026-10-08: 4</title></rect>
 <rect class="c" style="animation-delay:1.034s" x="676" y="119" width="12" height="12" rx="2.5" fill="#0e4429"><title>2026-10-09: 1</title></rect>
 <rect class="c" style="animation-delay:1.056s" x="676" y="134" width="12" height="12" rx="2.5" fill="#0e4429"><title>2026-10-10: 1</title></rect>
 <rect class="c" style="animation-delay:0.946s" x="691" y="44" width="12" height="12" rx="2.5" fill="#0e4429"><title>2026-10-11: 1</title></rect>
@@ -353,7 +353,7 @@
 <rect class="c" style="animation-delay:1.166s" x="751" y="134" width="12" height="12" rx="2.5" fill="#161b22"><title>2026-11-14: 0</title></rect>
 <rect class="c" style="animation-delay:1.056s" x="766" y="44" width="12" height="12" rx="2.5" fill="#161b22"><title>2026-11-15: 0</title></rect>
 <rect class="c" style="animation-delay:1.078s" x="766" y="59" width="12" height="12" rx="2.5" fill="#161b22"><title>2026-11-16: 0</title></rect>
-<rect class="c" style="animation-delay:1.100s" x="766" y="74" width="12" height="12" rx="2.5" fill="#26a641"><title>2026-11-17: 8</title></rect>
+<rect class="c" style="animation-delay:1.100s" x="766" y="74" width="12" height="12" rx="2.5" fill="#006d32"><title>2026-11-17: 8</title></rect>
 <rect class="c" style="animation-delay:1.122s" x="766" y="89" width="12" height="12" rx="2.5" fill="#006d32"><title>2026-11-18: 5</title></rect>
 <rect class="c" style="animation-delay:1.144s" x="766" y="104" width="12" height="12" rx="2.5" fill="#0e4429"><title>2026-11-19: 1</title></rect>
 <rect class="c" style="animation-delay:1.166s" x="766" y="119" width="12" height="12" rx="2.5" fill="#161b22"><title>2026-11-20: 0</title></rect>
@@ -382,10 +382,11 @@
 <rect class="c" style="animation-delay:1.254s" x="811" y="134" width="12" height="12" rx="2.5" fill="#161b22"><title>2026-12-12: 0</title></rect>
 <rect class="c" style="animation-delay:1.144s" x="826" y="44" width="12" height="12" rx="2.5" fill="#39d353"><title>2026-12-13: 14</title></rect>
 <rect class="c" style="animation-delay:1.166s" x="826" y="59" width="12" height="12" rx="2.5" fill="#161b22"><title>2026-12-14: 0</title></rect>
-<rect class="c" style="animation-delay:1.188s" x="826" y="74" width="12" height="12" rx="2.5" fill="#39d353"><title>2026-12-15: 11</title></rect>
-<rect class="c" style="animation-delay:1.210s" x="826" y="89" width="12" height="12" rx="2.5" fill="#26a641"><title>2026-12-16: 10</title></rect>
-<text class="t" style="animation-delay:1.4s" x="46" y="177" fill="#c9d1d9" font-size="13">175 contribuciones en el último año</text>
-<text class="t" style="animation-delay:1.4s" x="46" y="197" fill="#8b949e">racha actual 2d · racha más larga 35d · mejor día 14 (2026-12-08)</text>
+<rect class="c" style="animation-delay:1.188s" x="826" y="74" width="12" height="12" rx="2.5" fill="#26a641"><title>2026-12-15: 11</title></rect>
+<rect class="c" style="animation-delay:1.210s" x="826" y="89" width="12" height="12" rx="2.5" fill="#26a641"><title>2026-12-16: 11</title></rect>
+<rect class="c" style="animation-delay:1.232s" x="826" y="104" width="12" height="12" rx="2.5" fill="#39d353"><title>2026-12-17: 17</title></rect>
+<text class="t" style="animation-delay:1.4s" x="46" y="177" fill="#c9d1d9" font-size="13">193 contribuciones en el último año</text>
+<text class="t" style="animation-delay:1.4s" x="46" y="197" fill="#8b949e">racha actual 3d · racha más larga 35d · mejor día 17 (2026-12-17)</text>
 <text class="t" style="animation-delay:1.4s" x="685" y="177" fill="#8b949e">Menos</text>
 <rect class="t" style="animation-delay:1.4s" x="729" y="167" width="12" height="12" rx="2.5" fill="#161b22"/>
 <rect class="t" style="animation-delay:1.4s" x="744" y="167" width="12" height="12" rx="2.5" fill="#0e4429"/>
